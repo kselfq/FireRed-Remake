@@ -1,12 +1,12 @@
 {
   "version": 1,
   "gameRoot": "C:\\Users\\Key\\Documents\\GitHub\\FireRed-Remake",
-  "activeMinutes": 998,
-  "tilesPlaced": 311243,
-  "undoCount": 160,
+  "activeMinutes": 1193,
+  "tilesPlaced": 311246,
+  "undoCount": 166,
   "redoCount": 0,
   "mapsCreated": 0,
-  "mapsSaved": 229,
+  "mapsSaved": 285,
   "mapEdits": {
     "5": 138104,
     "12": 1,
@@ -15,14 +15,16 @@
     "54": 8316,
     "80": 8316,
     "127": 8316,
+    "134": 1,
     "170": 8316,
     "201": 8316,
+    "227": 2,
     "239": 50,
     "245": 53871,
     "250": 61005
   },
-  "sessionCount": 16,
+  "sessionCount": 21,
   "firstOpened": "2026-11-03T20:29:28.269Z",
-  "lastSaved": "2026-11-11T05:39:00.408Z",
+  "lastSaved": "2026-11-17T04:58:07.867Z",
   "custom": {}
 }

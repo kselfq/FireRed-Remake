@@ -35,10 +35,10 @@ module CustomMessageBoxPosition
 
     # 2. TEXT & FONT
     if @messageSkin == :skin1
-      text.width = 980 - 32; text.x = box.x - 16; text.y = box.y + 10    
+      text.width = 980 - 32; text.x = box.x - 12; text.y = box.y + 10    
       @arrow_base_x = box.x; @arrow_base_y = box.y; @arrow_offset_x = 920   
     else
-      text.width = 792 - 40; text.x = box.x - 12; text.y = box.y + 6    
+      text.width = 792 - 32; text.x = box.x - 8; text.y = box.y + 10    
       @arrow_base_x = box.x; @arrow_base_y = box.y; @arrow_offset_x = 720   
     end
     text.opacity = 0; text.back_opacity = 0; text.contents_opacity = 255 
